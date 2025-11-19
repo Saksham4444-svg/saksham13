@@ -1,0 +1,5 @@
+p=("enter your number:")
+print('*'*30)
+print('orginal number:',p)
+print('masked number:',p.replace(p[5:12],'*'*(len(p)-2)))
+print('*'*30)
